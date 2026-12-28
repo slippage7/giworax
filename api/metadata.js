@@ -9,7 +9,7 @@ import {
   sendJson,
 } from './_shared.js';
 
-const SITE = 'https://giworaxx.vercel.app';
+const SITE = 'https://giworax.vercel.app';
 
 // POST /api/metadata  (JSON body)
 // Builds the token metadata document from validated fields, stores it in
