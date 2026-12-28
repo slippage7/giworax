@@ -12,7 +12,8 @@
     "@ammora-protocol/sdk": "0.4.4",
     "viem": "2.55.18",
     "react": "18.3.1",
-    "react-dom": "18.3.1"
+    "react-dom": "18.3.1",
+    "@vercel/blob": "^1.1.1"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "4.3.4",
