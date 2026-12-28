@@ -430,9 +430,6 @@ const NAV_ITEMS = [
   { id: 'Registry', label: 'Registry' },
   { id: 'Config Studio', label: 'Config Studio' },
   { id: 'Token Launch', label: 'Token Launch' },
-  { id: 'Trade', label: 'Trade' },
-  { id: 'Graduation', label: 'Graduation' },
-  { id: 'Settings', label: 'Settings' },
 ];
 
 function BondingCurve() {
@@ -1952,6 +1949,11 @@ export default function App() {
                 >
                   GIWA Bridge <span aria-hidden="true">↗</span>
                 </a>
+              </div>
+              <div className="tools-links" style={{ marginTop: 12 }}>
+                <button className="link-btn" onClick={() => setPage('Trade')}>Open Trade ↗</button>
+                <button className="link-btn" onClick={() => setPage('Graduation')}>Open Graduation ↗</button>
+                <button className="link-btn" onClick={() => setPage('Settings')}>Deployment Settings ↗</button>
               </div>
             </section>
           </>
