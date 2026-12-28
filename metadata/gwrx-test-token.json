@@ -1,0 +1,20 @@
+{
+  "name": "GIWORAX Test Token",
+  "symbol": "GWRX",
+  "description": "A test token created on GIWA Sepolia through the independent GIWORAX launchpad. This token is for testnet experimentation only and has no mainnet value.",
+  "external_url": "https://giworax.vercel.app",
+  "attributes": [
+    {
+      "trait_type": "Network",
+      "value": "GIWA Sepolia"
+    },
+    {
+      "trait_type": "Project",
+      "value": "GIWORAX"
+    },
+    {
+      "trait_type": "Token Type",
+      "value": "Testnet"
+    }
+  ]
+}
